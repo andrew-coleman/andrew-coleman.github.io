@@ -1,34 +1,3 @@
-/**
- * Welcome to your Workbox-powered service worker!
- *
- * You'll need to register this file in your web app and you should
- * disable HTTP caching for this file too.
- * See https://goo.gl/nhQhGp
- *
- * The rest of the code is auto-generated. Please don't update this file
- * directly; instead, make changes to your Workbox build configuration
- * and re-run your build process.
- * See https://goo.gl/2aRDsh
- */
-
-importScripts("https://storage.googleapis.com/workbox-cdn/releases/3.6.3/workbox-sw.js");
-
-importScripts(
-  "/precache-manifest.00206ec4991f7e3e5a221892a54bc6c0.js"
-);
-
-workbox.clientsClaim();
-
-/**
- * The workboxSW.precacheAndRoute() method efficiently caches and responds to
- * requests for URLs in the manifest.
- * See https://goo.gl/S9QRab
- */
-self.__precacheManifest = [].concat(self.__precacheManifest || []);
-workbox.precaching.suppressWarnings();
-workbox.precaching.precacheAndRoute(self.__precacheManifest, {});
-
-workbox.routing.registerNavigationRoute("/index.html", {
-  
-  blacklist: [/^\/_/,/\/[^/]+\.[^/]+$/],
-});
+if(!self.define){let e,i={};const s=(s,n)=>(s=new URL(s+".js",n).href,i[s]||new Promise(i=>{if("document"in self){const e=document.createElement("script");e.src=s,e.onload=i,document.head.appendChild(e)}else e=s,importScripts(s),i()}).then(()=>{let e=i[s];if(!e)throw new Error(`Module ${s} didn’t register its module`);return e}));self.define=(n,r)=>{const t=e||("document"in self?document.currentScript.src:"")||location.href;if(i[t])return;let c={};const l=e=>s(e,t),a={module:{uri:t},exports:c,require:l};i[t]=Promise.all(n.map(e=>a[e]||l(e))).then(e=>(r(...e),c))}}define(["./workbox-1425c628"],function(e){"use strict";self.addEventListener("message",e=>{e.data&&"SKIP_WAITING"===e.data.type&&self.skipWaiting()}),e.clientsClaim(),e.precacheAndRoute([{url:"/editor.worker.js",revision:"0cc96917c3e93fb52c89181739d9425b"},{url:"/index.html",revision:"a1ff58ee4ac4dbb2bf558cd3e2c11f01"},{url:"/json.worker.js",revision:"1fee3f502b6a4efa452b186e2b243cd4"},{url:"/json.worker.js.LICENSE.txt",revision:"fa4625eb26bdebf7b3b943cbebe87153"},{url:"/static/css/648.2d330859.css",revision:null},{url:"/static/css/main.754b6127.css",revision:null},{url:"/static/js/25.0ff072a5.chunk.js",revision:null},{url:"/static/js/614.9937e18f.chunk.js",revision:null},{url:"/static/js/648.f00e7164.js.LICENSE.txt",revision:"98e341b4aa5f81c79291e2129a13db83"},{url:"/static/js/811.7ab51ccd.chunk.js",revision:null},{url:"/static/js/811.7ab51ccd.chunk.js.LICENSE.txt",revision:"fa4625eb26bdebf7b3b943cbebe87153"},{url:"/static/js/840.5eeb2a1f.chunk.js",revision:null},{url:"/static/js/main.a3273f91.js",revision:null},{url:"/static/js/runtime~main.8b63491e.js",revision:null},{url:"/static/media/088e37943a261fcb3214.088e3794.svg",revision:null},{url:"/static/media/4cddd7b96c32402c1412.4cddd7b9.svg",revision:null},{url:"/static/media/92b103a6aaf0efc6a044.92b103a6.js",revision:null},{url:"/static/media/98604ef1a5065a065f35.98604ef1.png",revision:null},{url:"/static/media/Slack_Mark_Monochrome_White.fae42b82.svg",revision:null},{url:"/static/media/codicon.f6283f7c.ttf",revision:null},{url:"/static/media/ec9799ff80835acceac3.ec9799ff.png",revision:null},{url:"/static/media/share.ec90ef59.svg",revision:null}],{}),e.registerRoute(new e.NavigationRoute(e.createHandlerBoundToURL("/index.html"),{denylist:[/^\/_/,/\/[^/]+\.[^/]+$/]}))});
+//# sourceMappingURL=service-worker.js.map
+//# sourceMappingURL=service-worker.js.map
